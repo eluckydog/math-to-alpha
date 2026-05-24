@@ -128,6 +128,3 @@ MIT — use it, fork it, build on it.
 ## 🔗 Related
 
 - arXiv:2603.14100 — McCann, O'Brien, Rankin: *Singularities are discrete in equilibrium*
-- [pi-as-u1-period](https://github.com/eluckydog/pi-as-u1-period) — π as U(1) period across physics domains
-- [e-as-growth-constant](https://github.com/eluckydog/e-as-growth-constant) — e as the fingerprint of continuous growth
-- [euler-bridge](https://github.com/eluckydog/euler-bridge) — Euler's formula as a cross-domain mapping validator
